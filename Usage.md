@@ -9,7 +9,10 @@ Task-specific scripts automate this workflow for [TAC13](../tree/master/scripts/
 
 For data in [TAC14 format](data format):
 ```
-./nel prepare-tac -q /path/to/gold.xml /path/to/gold.tab > gold.combined.tsv
+./nel prepare-tac \
+    -q /path/to/gold.xml \
+    /path/to/gold.tab \
+    > gold.combined.tsv
 ```
 
 For data in TAC12 and TAC13 format, remove extra columns first, e.g.:
@@ -17,20 +20,31 @@ For data in TAC12 and TAC13 format, remove extra columns first, e.g.:
 cat /path/to/gold.tab \
     | cut -f1,2,3 \
     > gold.tab
+./nel prepare-tac \
+    -q /path/to/gold.xml \
+    gold.tab \
+    > gold.combined.tsv
 ```
 
 ## Convert system output to evaluation format
 
 For data in [TAC14 format](data format):
 ```
-./nel prepare-tac -q /path/to/system.xml /path/to/system.tab > system.combined.tsv
+./nel prepare-tac \
+    -q /path/to/system.xml \
+    /path/to/system.tab \
+    > system.combined.tsv
 ```
 
 For data in TAC12 and TAC13 format, add NE type column first, e.g.:
 ```
-cat /path/to/gold.tab \
+cat /path/to/system.tab \
     | awk 'BEGIN{OFS="\t"} {print $1,$2,"NA",$3}' \
-    > gold.tab
+    > system.tab
+./nel prepare-tac \
+    -q /path/to/system.xml \
+    system.tab \
+    > system.combined.tsv
 ```
 
 ## Evaluate system output
