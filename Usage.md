@@ -2,7 +2,7 @@
 
 The following describes usage through a typical workflow.
 
-Task-specific scripts automate this workflow for [TAC13](../tree/master/scripts/run_tac13_all.sh) and [TAC14](../tree/master/scripts/run_tac14_all.sh).
+Task-specific scripts automate this workflow for [TAC13](../tree/master/scripts/run_tac13_evaluation.sh) and [TAC14](../tree/master/scripts/run_tac14_evaluation.sh).
 
 
 ## Convert gold standard to evaluation format
