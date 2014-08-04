@@ -33,10 +33,10 @@ cat /path/to/gold.tab \
     > gold.tab
 ```
 
-## Evaluate system output with respect to gold standard
+## Evaluate system output
 
 
-## Calculate confidence intervals for link evaluation measures
+## Calculate confidence intervals
 
 
 # Additional capabilities
@@ -45,7 +45,7 @@ cat /path/to/gold.tab \
 ## Analyze error types
 
 
-## Filter gold/output for evaluation on data subsets
+## Filter data for evaluation on subsets
 
 
 ## Calculate significant differences
