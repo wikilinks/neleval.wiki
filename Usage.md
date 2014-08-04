@@ -1,3 +1,20 @@
+# Overview
+
+The NEL evaluation tools are invoked using `./nel` inside the repository:
+```
+usage: ./nel <command> [<args>]
+```
+
+To see the list of commands:
+```
+./nel
+```
+
+To see help for a specific command:
+```
+./nel evaluate -h
+```
+
 # Basic usage
 
 The following describes usage through a typical workflow.
