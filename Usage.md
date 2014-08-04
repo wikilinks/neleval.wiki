@@ -5,12 +5,12 @@ The NEL evaluation tools are invoked using `./nel` inside the repository:
 usage: ./nel <command> [<args>]
 ```
 
-To see the list of commands:
+To list available commands:
 ```
 ./nel
 ```
 
-To see help for a specific command:
+To get help for a specific command:
 ```
 ./nel evaluate -h
 ```
