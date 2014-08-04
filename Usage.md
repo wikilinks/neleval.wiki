@@ -1,0 +1,51 @@
+# Basic usage
+
+The following describes usage through a typical workflow.
+
+Task-specific scripts automate this workflow for [TAC13](../tree/master/scripts/run_tac13_all.sh) and [TAC14](../tree/master/scripts/run_tac14_all.sh).
+
+
+## Convert gold standard to evaluation format
+
+For data in [TAC14 format](data format):
+```
+./nel prepare-tac -q /path/to/gold.xml /path/to/gold.tab > gold.combined.tsv
+```
+
+For data in TAC12 and TAC13 format, remove extra columns first, e.g.:
+```
+cat /path/to/gold.tab \
+    | cut -f1,2,3 \
+    > gold.tab
+```
+
+## Convert system output to evaluation format
+
+For data in [TAC14 format](data format):
+```
+./nel prepare-tac -q /path/to/system.xml /path/to/system.tab > system.combined.tsv
+```
+
+For data in TAC12 and TAC13 format, add NE type column first, e.g.:
+```
+cat /path/to/gold.tab \
+    | awk 'BEGIN{OFS="\t"} {print $1,$2,"NA",$3}' \
+    > gold.tab
+```
+
+## Evaluate system output with respect to gold standard
+
+
+## Calculate confidence intervals for link evaluation measures
+
+
+# Additional capabilities
+
+
+## Analyze error types
+
+
+## Filter gold/output for evaluation on data subsets
+
+
+## Calculate significant differences
