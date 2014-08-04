@@ -1,17 +1,17 @@
 # Overview
 
-The NEL evaluation tools are invoked using `./nel` inside the repository:
-```
-usage: ./nel <command> [<args>]
+The NEL evaluation tools are invoked using `./nel` inside the repository. Usage:
+```bash
+./nel <command> [<args>]
 ```
 
 To list available commands:
-```
+```bash
 ./nel
 ```
 
 To get help for a specific command:
-```
+```bash
 ./nel evaluate -h
 ```
 
@@ -25,7 +25,7 @@ Task-specific scripts automate this workflow for [TAC13](../tree/master/scripts/
 ## Convert gold standard to evaluation format
 
 For data in [TAC14 format](data format):
-```
+```bash
 ./nel prepare-tac \
     -q /path/to/gold.xml \
     /path/to/gold.tab \
@@ -33,7 +33,7 @@ For data in [TAC14 format](data format):
 ```
 
 For data in TAC12 and TAC13 format, remove extra columns first, e.g.:
-```
+```bash
 cat /path/to/gold.tab \
     | cut -f1,2,3 \
     > gold.tab
@@ -46,7 +46,7 @@ cat /path/to/gold.tab \
 ## Convert system output to evaluation format
 
 For data in [TAC14 format](data format):
-```
+```bash
 ./nel prepare-tac \
     -q /path/to/system.xml \
     /path/to/system.tab \
@@ -54,7 +54,7 @@ For data in [TAC14 format](data format):
 ```
 
 For data in TAC12 and TAC13 format, add NE type column first, e.g.:
-```
+```bash
 cat /path/to/system.tab \
     | awk 'BEGIN{OFS="\t"} {print $1,$2,"NA",$3}' \
     > system.tab
