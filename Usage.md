@@ -78,7 +78,7 @@ To calculate micro-averaged scores for all evaluation measures:
 
 ## Calculate confidence intervals
 
-To calculate confidence intervals for TAC14 typed wikification measure:
+To calculate confidence intervals using bootstrap resampling:
 ```bash
 ./cne confidence \
     -l tac14 \                # report TAC14 wikification measure
