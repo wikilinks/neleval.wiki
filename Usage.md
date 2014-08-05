@@ -114,6 +114,7 @@ We recommend calculating significance for selected system pairs as it can take a
 
 ## Analyze error types
 
+To create a table of classification errors:
 ```bash
 ./nel analyze \
     -s \                      # print summary table
