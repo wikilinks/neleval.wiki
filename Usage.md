@@ -17,9 +17,7 @@ To get help for a specific command:
 
 # Basic usage
 
-The following describes usage through a typical workflow.
-
-Task-specific scripts automate this workflow for [TAC13](../tree/master/scripts/run_tac13_evaluation.sh) and [TAC14](../tree/master/scripts/run_tac14_evaluation.sh).
+The following describes a typical workflow. See also [run_tac13_evaluation.sh](../tree/master/scripts/run_tac13_evaluation.sh) and [run_tac14_evaluation.sh](../tree/master/scripts/run_tac14_evaluation.sh).
 
 
 ## Convert gold standard to evaluation format
@@ -65,6 +63,16 @@ cat /path/to/system.tab \
 ```
 
 ## Evaluate system output
+
+```bash
+./nel evaluate \
+    -l all \               # report all linking evaluation metrics
+    -c all \               # report all clustering evaluation metrics
+    -f 'tab_format' \      # print results in tab-separated format
+    -g gold.combined.tsv \ # prepared gold standard annnotation
+    system.combined.tsv \  # prepared system output
+    > system.evaluation    # evaluation output file
+```
 
 
 ## Calculate confidence intervals
