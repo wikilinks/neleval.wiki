@@ -70,10 +70,15 @@ To calculate micro-averaged scores for all evaluation measures:
     -l all \                  # report all linking evaluation measures
     -c all \                  # report all clustering evaluation measures
     -f tab \                  # print results in tab-separated format
-    -g gold.combined.tsv \    # prepared gold standard annnotation
+    -g gold.combined.tsv \    # prepared gold standard annotation
     system.combined.tsv \     # prepared system output
     > system.evaluation
 ```
+
+
+# Advanced usage
+
+The following describes additional commands for analysis. See also [run_tac13_all.sh](../tree/master/scripts/run_tac13_all.sh) and [run_tac14_all.sh](../tree/master/scripts/run_tac14_all.sh).
 
 
 ## Calculate confidence intervals
@@ -81,21 +86,43 @@ To calculate micro-averaged scores for all evaluation measures:
 To calculate confidence intervals using bootstrap resampling:
 ```bash
 ./cne confidence \
-    -l tac14 \                # report TAC14 wikification measure
+    -l tac14 \                # report CI for TAC14 wikification measure
     -f tab \                  # print results in tab-separated format
-    -g gold.combined.tsv \    # prepared gold standard annnotation
+    -g gold.combined.tsv \    # prepared gold standard annotation
     system.combined.tsv \     # prepared system output
     > system.confidence
 ```
 
+We recommend that you `pip install joblib` and use `-j NUM_JOBS` to run this in parallel.
 
-# Additional capabilities
+
+## Calculate significant differences
+
+It is also possible to calculate pairwise differences:
+```bash
+./cne significance \
+    --permute \               # use permutation method
+    -f tab \                  # print results in tab-separated format
+    -g gold.combined.tsv \    # prepared gold standard annotation
+    system1.combined.tsv \    # prepared system1 output
+    system2.combined.tsv \    # prepared system2 output
+    > system1-system2.significance
+```
+
+We recommend calculating significance for selected system pairs as it can take a while over all N choose 2 combinations of systems.  You can also use `-j NUM_JOBS` to run this in parallel.
 
 
 ## Analyze error types
 
+```bash
+./nel analyze \
+    -s \                      # print summary table
+    -g gold.combined.tsv \    # prepared gold standard annnotation
+    system.combined.tsv \     # prepared system output
+    > system.analysis
+```
+
 
 ## Filter data for evaluation on subsets
 
-
-## Calculate significant differences
+TODO Refactor filter and update scripts/documentation.
