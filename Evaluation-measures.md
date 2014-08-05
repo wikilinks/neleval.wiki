@@ -42,16 +42,13 @@ TAC 2014 will report two official measures, one for linking/wikification and one
 
 ## Clustering evaluation
 
-`muc` TODO
+A number of coreference evaluation metrics have been proposed, many of which are described in Pradhan et al. (2014). Each cluster represents a predicted entity ID. In the following metrics, mentions are matched between gold standard and predicted clusters *where they have an identical textual span*:
+* `muc` TODO
+* `b_cubed` TODO
+* `entity_ceaf` TODO
+* `pairwise` TODO
 
-`b_cubed` TODO
-
-`b_cubed_plus` TODO
-
-`entity_ceaf` TODO
-
-`pairwise_f1` TODO
-
+The TAC KBP evaluation measure `b_cubed_plus` is also supported. In it, mentions are matched where both the span and the KB entity (where applicable) are identical.
 
 # References
 
@@ -60,5 +57,7 @@ Cornolti et al. (2013). [A framework for benchmarking entity-annotation systems]
 Hachey et al. (2014). [Cheap and easy entity evaluation](http://www.aclweb.org/anthology///P/P14/P14-2076.pdf). In ACL.
 
 Ji & Grishman (2011). [Knowledge base population: successful approaches and challenges](http://www.aclweb.org/anthology/P11-1115). In ACL.
+
+Pradhan et al. (2014). [Scoring Coreference Partitions of Predicted Mentions: A Reference Implementation](http://www.aclweb.org/anthology/P14-2006). In ACL.
 
 Tjong Kim Sang & De Meulder (2003). [Introduction to the CoNLL-2003 shared task: Language-independent named entity recognition](http://www.cnts.ua.ac.be/conll2003/pdf/14247tjo.pdf). In CoNLL.
