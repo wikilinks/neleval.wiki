@@ -12,7 +12,7 @@ To list available commands:
 
 To get help for a specific command:
 ```bash
-./nel evaluate -h
+./nel <command> -h
 ```
 
 # Basic usage
