@@ -43,12 +43,15 @@ TAC 2014 will report two official measures, one for linking/wikification and one
 ## Clustering evaluation
 
 A number of coreference evaluation metrics have been proposed, many of which are described in Pradhan et al. (2014). Each cluster represents a predicted entity ID. In the following metrics, mentions are matched between gold standard and predicted clusters *where they have an identical textual span*:
-* `muc` TODO
-* `b_cubed` TODO
-* `entity_ceaf` TODO
-* `pairwise` TODO
+* `entity_ceaf` maximises the score for a bijective mapping between true and predicted clusters, where cluster pairs are scored by their Dice coefficient (= F1).
+* `mention_ceaf` is similar, but pairs are scored by the number of overlapping mentions.
+* `b_cubed` assesses the proportion of each mention's cluster that is shared between gold and predicted clusterings.
+* `muc` counts the number of edits required to translate the gold clustering into the prediction.
+* `pairwise` measures the proportion of mention pairs occurring in the same cluster in both true and predicted clusterings. It is similar to the Rand Index.
 
 The TAC KBP evaluation measure `b_cubed_plus` is also supported. In it, mentions are matched where both the span and the KB entity (where applicable) are identical.
+
+We follow Pradhan et al. (2014) in not accounting specially for discrepancy between the gold set of mentions and those predicted.
 
 # References
 
