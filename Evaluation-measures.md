@@ -13,8 +13,15 @@ TAC 2014 will report two official measures, one for linking/wikification and one
 
 ## Clustering evaluation
 
-`mention_ceaf` is a micro-averaged evaluation of all mentions — both KB and nil. Clusters are evaluated based on an optimal alignment between system and gold clusters. A mention is correct if its system and gold standard clusters are aligned.
+`mention_ceaf` is a coreference evaluation of all mentions — both KB and nil. Clusters are evaluated based on an optimal alignment between system and gold clusters, where cluster pairs are scored by the number of mentions they share. Therefore a mention is correct if its system and gold standard clusters are aligned.
 
+This metric is not constrained by entity type, or by the requirement that a prediction selects the correct KB id (which holds in `b_cubed_plus`).
+
+## Assessing statistical significance
+
+We use randomised permutation/bootstrap methods to provide a statistical significance test over pairs of systems, but for many systems it will have a long runtime; we also provide a tool to calculate confidence intervals at given percentiles. Overlapping confidence intervals may indicate that system performances do not differ significantly.
+
+Note that bootstrap resampling is performed over documents from a single system run. This makes the assumption that predictions on each document are made independently, which is certainly untrue for nil clustering, and may be untrue for linking approaches that exploit cross-document clustering.
 
 # Additional diagnostic measures
 
@@ -44,7 +51,6 @@ TAC 2014 will report two official measures, one for linking/wikification and one
 
 A number of coreference evaluation metrics have been proposed, many of which are described in Pradhan et al. (2014). Each cluster represents a predicted entity ID. In the following metrics, mentions are matched between gold standard and predicted clusters *where they have an identical textual span*:
 * `entity_ceaf` maximises the score for a bijective mapping between gold and predicted clusters, where cluster pairs are scored by their Dice coefficient (= F1).
-* `mention_ceaf` is similar, but pairs are scored by the number of overlapping mentions.
 * `b_cubed` assesses the proportion of each mention's cluster that is shared between gold and predicted clusterings.
 * `muc` counts the number of edits required to translate the gold clustering into the prediction.
 * `pairwise` measures the proportion of mention pairs occurring in the same cluster in both gold and predicted clusterings. It is similar to the Rand Index.
