@@ -130,9 +130,7 @@ The following describes a workflow for evaluation over subsets of mentions. See 
 
 ## Filter prepared data
 
-Prepared data is in a simple tab-separated format with one mention per line and six columns: `document_id`, `start_offset`, `end_offset`, `kb_or_nil_id`, `score`, `entity_type`. It is possible to use command line tools (e.g., `grep`, `awk`) to select mentions for evaluation.
-
-To assess performance on people, for instance, first select person mentions from prepared gold standard and system output files:
+Prepared data is in a simple tab-separated format with one mention per line and six columns: `document_id`, `start_offset`, `end_offset`, `kb_or_nil_id`, `score`, `entity_type`. It is possible to use command line tools (e.g., `grep`, `awk`) to select mentions for evaluation, e.g.:
 ```bash
 cat gold.combined.tsv \      # prepared gold standard annotation
     | egrep 'PER$' \         # select lines with PER entity type
@@ -142,7 +140,9 @@ cat system.combined.tsv \    # prepared system output
     > system.PER.tsv         # filtered system output
 ```
 
-Then run evaluate on these mention subsets:
+## Evaluate on filtered data
+
+After filtering, evaluation is run as before:
 ```bash
 ./nel evaluate \
     -l all \                  # report all linking evaluation measures
