@@ -1,6 +1,6 @@
 # Overview
 
-The evaluation tool provides a range of linking and clustering evaluation measures. These are described briefly below. For more details of correspondences between measures here and in the literature, see [Hachey et al. (2014)](http://www.aclweb.org/anthology///P/P14/P14-2076.pdf).
+The evaluation tool provides a range of linking and clustering evaluation measures. These are described briefly below. For more details of correspondences between measures here and in the literature, see [Hachey et al. (2014)](http://www.aclweb.org/anthology/P14-2076.pdf) and [Pradhan et al.'s (2014)](http://www.aclweb.org/anthology/P14-2006.pdf).
 
 
 # Official TAC 2014 measures
@@ -61,10 +61,10 @@ For more detail, see Pradhan et al.'s (2014) excellent overview of clustering me
 
 Cornolti et al. (2013). [A framework for benchmarking entity-annotation systems](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/40749.pdf). In WWW.
 
-Hachey et al. (2014). [Cheap and easy entity evaluation](http://www.aclweb.org/anthology///P/P14/P14-2076.pdf). In ACL.
+Hachey et al. (2014). [Cheap and easy entity evaluation](http://www.aclweb.org/anthology/P14-2076.pdf). In ACL.
 
-Ji & Grishman (2011). [Knowledge base population: successful approaches and challenges](http://www.aclweb.org/anthology/P11-1115). In ACL.
+Ji & Grishman (2011). [Knowledge base population: successful approaches and challenges](http://www.aclweb.org/anthology/P11-1115.pdf). In ACL.
 
-Pradhan et al. (2014). [Scoring Coreference Partitions of Predicted Mentions: A Reference Implementation](http://www.aclweb.org/anthology/P14-2006). In ACL.
+Pradhan et al. (2014). [Scoring Coreference Partitions of Predicted Mentions: A Reference Implementation](http://www.aclweb.org/anthology/P14-2006.pdf). In ACL.
 
 Tjong Kim Sang & De Meulder (2003). [Introduction to the CoNLL-2003 shared task: Language-independent named entity recognition](http://www.cnts.ua.ac.be/conll2003/pdf/14247tjo.pdf). In CoNLL.
