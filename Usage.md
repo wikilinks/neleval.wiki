@@ -15,6 +15,8 @@ To get help for a specific command:
 ./nel <command> -h
 ```
 
+The commands that are relevant to TAC evaluation and analysis are described below.
+
 # Basic usage
 
 The following describes a typical workflow. See also [run_tac14_evaluation.sh](../tree/master/scripts/run_tac14_evaluation.sh) and [run_tac13_evaluation.sh](../tree/master/scripts/run_tac13_evaluation.sh).
