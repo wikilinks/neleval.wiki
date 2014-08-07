@@ -44,7 +44,7 @@ The evaluation tool also provides a number of diagnostic measures available to i
 
 ## Clustering evaluation
 
-`entity_ceaf` — like `mention_ceaf` — is based on a one-to-one alignment between system and gold entity clusters. It maximises the score for a bijective, where system-gold cluster pairs are scored by their Dice coefficient. System and gold mentions must have the same span to affect the alignment. However, unmatched mentions do affect precision and recall.
+`entity_ceaf` — like `mention_ceaf` — is based on a one-to-one alignment between system and gold entity clusters. Here system-gold cluster pairs are scored by their Dice coefficient.
 
 `b_cubed` assesses the proportion of each mention's cluster that is shared between gold and predicted clusterings.
 
