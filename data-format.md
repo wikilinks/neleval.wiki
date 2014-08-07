@@ -43,7 +43,7 @@ EDL14_ENG_TRAINING_0002    E0604067    GPE    1.0
 Note that it is possible to provide more than one response for a given mention by adding extra lines. However, the current set of evaluation measures only consider one response per mention (the one with the highest score).
 
 
-## TAC 2009-2013
+# TAC 2009-2013
 
 Before 2014, the mention `xml` was provided and systems only need to output a tab-separated link ID file containing `query_id`, `kb_or_nil_id`, and `score` fields. To evaluate on these data sets, first add a `ne_type` field as per the 2014 format. Then use the gold `xml` file when [converting system output to evaluation format](https://github.com/wikilinks/neleval/wiki/Usage#convert-gold-standard-to-evaluation-format).
 
