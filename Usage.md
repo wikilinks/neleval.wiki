@@ -17,7 +17,7 @@ To get help for a specific command:
 
 # Basic usage
 
-The following describes a typical workflow. See also [run_tac13_evaluation.sh](../tree/master/scripts/run_tac13_evaluation.sh) and [run_tac14_evaluation.sh](../tree/master/scripts/run_tac14_evaluation.sh).
+The following describes a typical workflow. See also [run_tac14_evaluation.sh](../tree/master/scripts/run_tac14_evaluation.sh) and [run_tac13_evaluation.sh](../tree/master/scripts/run_tac13_evaluation.sh).
 
 
 ## Convert gold standard to evaluation format
@@ -78,7 +78,7 @@ To calculate micro-averaged scores for all evaluation measures:
 
 # Advanced usage
 
-The following describes additional commands for analysis. See also [run_tac13_all.sh](../tree/master/scripts/run_tac13_all.sh) and [run_tac14_all.sh](../tree/master/scripts/run_tac14_all.sh).
+The following describes additional commands for analysis. See also [run_tac14_all.sh](../tree/master/scripts/run_tac14_all.sh) (TODO) and [run_tac13_all.sh](../tree/master/scripts/run_tac13_all.sh).
 
 
 ## Calculate confidence intervals
@@ -124,6 +124,31 @@ To create a table of classification errors:
 ```
 
 
-## Filter data for evaluation on subsets
+# Filter data for evaluation on subsets
 
-TODO Refactor filter and update scripts/documentation.
+The following describes a workflow for evaluation over subsets of mentions. See also [run_tac14_filtered.sh](../tree/master/scripts/run_tac14_filtered.sh) (TODO) and [run_tac13_filtered.sh](../tree/master/scripts/run_tac13_filtered.sh).
+
+## Filter prepared data
+
+Prepared data is in a simple tab-separated format with one mention per line and six columns: `document_id`, `start_offset`, `end_offset`, `kb_or_nil_id`, `score`, `entity_type`. It is possible to use command line tools (e.g., `grep`, `awk`) to filter out mentions for evaluation.
+
+To assess performance on linking/clustering people, first select person mentions from prepared gold standard and system output files:
+```bash
+cat $gold.combined.tsv \     # prepared gold standard annotation
+    | egrep 'PER$' \         # select lines with PER entity type
+    > $gold.PER.tsv          # filtered gold standard annotation
+cat $system.combined.tsv \   # prepared system output
+    | egrep 'PER$' \         # select lines with PER entity type
+    > $system.PER.tsv        # filtered system output
+```
+
+Then run evaluate on these mention subsets:
+```bash
+./nel evaluate \
+    -l all \                  # report all linking evaluation measures
+    -c all \                  # report all clustering evaluation measures
+    -f tab \                  # print results in tab-separated format
+    -g gold.PER.tsv \         # filtered gold standard annotation
+    system.PER.tsv \          # filtered system output
+    > system.PER.evaluation
+```
