@@ -1,6 +1,6 @@
 # Overview 
 
-We use randomised permutation/bootstrap methods to provide a statistical significance test over pairs of systems, but for many systems it will have a long runtime; we also provide a tool to calculate confidence intervals at given percentiles. Overlapping confidence intervals may indicate that system performances do not differ significantly.
+We use randomised permutation/bootstrap methods to provide [a statistical significance test over pairs of systems](https://github.com/wikilinks/neleval/wiki/Usage#calculate-significant-differences), but for many systems it will have a long runtime; we also provide a tool to calculate [confidence intervals at given percentiles](https://github.com/wikilinks/neleval/wiki/Usage#calculate-confidence-intervals). Overlapping confidence intervals may indicate that system performances do not differ significantly.
 
 
 # Caveat
