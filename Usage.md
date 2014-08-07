@@ -130,7 +130,7 @@ The following describes a workflow for evaluation over subsets of mentions. See 
 
 ## Filter prepared data
 
-Prepared data is in a simple tab-separated format with one mention per line and six columns: `document_id`, `start_offset`, `end_offset`, `kb_or_nil_id`, `score`, `entity_type`. It is possible to use command line tools (e.g., `grep`, `awk`) to filter out mentions for evaluation.
+Prepared data is in a simple tab-separated format with one mention per line and six columns: `document_id`, `start_offset`, `end_offset`, `kb_or_nil_id`, `score`, `entity_type`. It is possible to use command line tools (e.g., `grep`, `awk`) to select mentions for evaluation.
 
 To assess performance on linking/clustering people, first select person mentions from prepared gold standard and system output files:
 ```bash
