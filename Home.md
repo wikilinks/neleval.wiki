@@ -3,6 +3,4 @@ Reference implementation of evaluation measures for [TAC](http://www.nist.gov/ta
 ###Contents:
 * [Usage](Usage)
 * [Evaluation measures](Evaluation measures)
-* [Data set](Data set)
-* [Data format](Data format)
-* [Benchmark results](Benchmark results)
+* [Data](Data)
