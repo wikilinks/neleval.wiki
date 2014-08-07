@@ -134,12 +134,12 @@ Prepared data is in a simple tab-separated format with one mention per line and 
 
 To assess performance on linking/clustering people, first select person mentions from prepared gold standard and system output files:
 ```bash
-cat gold.combined.tsv \     # prepared gold standard annotation
+cat gold.combined.tsv \      # prepared gold standard annotation
     | egrep 'PER$' \         # select lines with PER entity type
-    > gold.PER.tsv          # filtered gold standard annotation
-cat system.combined.tsv \   # prepared system output
+    > gold.PER.tsv           # filtered gold standard annotation
+cat system.combined.tsv \    # prepared system output
     | egrep 'PER$' \         # select lines with PER entity type
-    > system.PER.tsv        # filtered system output
+    > system.PER.tsv         # filtered system output
 ```
 
 Then run evaluate on these mention subsets:
