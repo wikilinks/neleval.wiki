@@ -13,7 +13,7 @@ TAC 2014 will report two official measures, one for linking/wikification and one
 
 ## Clustering evaluation
 
-`mention_ceaf` is a coreference evaluation of all mentions — both KB and nil. Clusters are evaluated based on an optimal alignment between system and gold clusters, where cluster pairs are scored by the number of mentions they share. Therefore a mention is correct if its system and gold standard clusters are aligned.
+`mention_ceaf` is based on a 1:1 alignment between system and gold clusters — both KB and nil. It maximises the score for a bijective mapping, where system-gold cluster pairs are scored by their overlap. System and gold mentions must have the same span to affect the alignment. However, unmatched mentions do affect precision and recall.
 
 
 # Additional diagnostic measures
@@ -44,19 +44,17 @@ The evaluation tool also provides a number of diagnostic measures available to i
 
 ## Clustering evaluation
 
-In the following, each cluster represents an entity. Mentions are matched between gold standard and predicted clusters *where they have an identical textual span*.
-
-`entity_ceaf` maximises the score for a bijective mapping between gold and predicted clusters, where cluster pairs are scored by their Dice coefficient (= F1).
+`entity_ceaf` — like `mention_ceaf` — is based on a 1:1 alignment between system and gold entity clusters. It maximises the score for a bijective, where system-gold cluster pairs are scored by their Dice coefficient. System and gold mentions must have the same span to affect the alignment. However, unmatched mentions do affect precision and recall.
 
 `b_cubed` assesses the proportion of each mention's cluster that is shared between gold and predicted clusterings.
 
-`b_cubed_plus` is identical to `b_cubed`, but a correct KB identifier is required for a match in addition to a correct span.
+`b_cubed_plus` is identical to `b_cubed`, but additionally requires a correct KB identifier for non-nil mentions.
 
 `muc` counts the number of edits required to translate the gold clustering into the prediction.
 
 `pairwise` measures the proportion of mention pairs occurring in the same cluster in both gold and predicted clusterings. It is similar to the Rand Index.
 
-Pradhan et al. (2014) give an excellent overview of clustering measures for coreference evaluation. We follow them in not accounting specially for discrepancy between the gold set of mentions and those predicted.
+For more detail, see Pradhan et al.'s (2014) excellent overview of clustering measures for coreference evaluation.
 
 
 # References
