@@ -134,12 +134,12 @@ The following describes a workflow for evaluation over subsets of mentions. See 
 
 Prepared data is in a simple tab-separated format with one mention per line and six columns: `document_id`, `start_offset`, `end_offset`, `kb_or_nil_id`, `score`, `entity_type`. It is possible to use command line tools (e.g., `grep`, `awk`) to select mentions for evaluation, e.g.:
 ```bash
-cat gold.combined.tsv \      # prepared gold standard annotation
-    | egrep 'PER$' \         # select lines with PER entity type
-    > gold.PER.tsv           # filtered gold standard annotation
-cat system.combined.tsv \    # prepared system output
-    | egrep 'PER$' \         # select lines with PER entity type
-    > system.PER.tsv         # filtered system output
+cat gold.combined.tsv \       # prepared gold standard annotation
+    | egrep "^eng-(NG|WL)-" \ # select newsgroup and blog mentions
+    > gold.WB.tsv             # filtered gold standard annotation
+cat system.combined.tsv \     # prepared system output
+    | egrep "^eng-(NG|WL)-" \ # select newsgroup and blog mentions
+    > system.WB.tsv           # filtered system output
 ```
 
 ## Evaluate on filtered data
@@ -150,7 +150,7 @@ After filtering, evaluation is run as before:
     -l all \                  # report all linking evaluation measures
     -c all \                  # report all clustering evaluation measures
     -f tab \                  # print results in tab-separated format
-    -g gold.PER.tsv \         # filtered gold standard annotation
-    system.PER.tsv \          # filtered system output
+    -g gold.WB.tsv \          # filtered gold standard annotation
+    system.WB.tsv \           # filtered system output
     > system.PER.evaluation
 ```
