@@ -15,9 +15,10 @@ TAC 2014 will report two official measures, one for linking/wikification and one
 
 `mention_ceaf` is a coreference evaluation of all mentions — both KB and nil. Clusters are evaluated based on an optimal alignment between system and gold clusters, where cluster pairs are scored by the number of mentions they share. Therefore a mention is correct if its system and gold standard clusters are aligned.
 
-This metric is not constrained by entity type, or by the requirement that a prediction selects the correct KB id (which holds in `b_cubed_plus`).
 
 # Additional diagnostic measures
+
+The evaluation tool also provides a number of diagnostic measures available to isolate performance of system components and compare to numbers reported elsewhere in the literature.
 
 
 ## Mention detection evaluation
