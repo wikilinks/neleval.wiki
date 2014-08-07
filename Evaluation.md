@@ -44,15 +44,20 @@ The evaluation tool also provides a number of diagnostic measures available to i
 
 ## Clustering evaluation
 
-A number of coreference evaluation metrics have been proposed, many of which are described in Pradhan et al. (2014). Each cluster represents a predicted entity ID. In the following metrics, mentions are matched between gold standard and predicted clusters *where they have an identical textual span*:
-* `entity_ceaf` maximises the score for a bijective mapping between gold and predicted clusters, where cluster pairs are scored by their Dice coefficient (= F1).
-* `b_cubed` assesses the proportion of each mention's cluster that is shared between gold and predicted clusterings.
-* `muc` counts the number of edits required to translate the gold clustering into the prediction.
-* `pairwise` measures the proportion of mention pairs occurring in the same cluster in both gold and predicted clusterings. It is similar to the Rand Index.
+In the following, each cluster represents an entity. Mentions are matched between gold standard and predicted clusters *where they have an identical textual span*.
 
-The TAC KBP evaluation measure `b_cubed_plus` is also supported. In it, mentions are matched where both the span and the KB entity (where applicable) are identical.
+`entity_ceaf` maximises the score for a bijective mapping between gold and predicted clusters, where cluster pairs are scored by their Dice coefficient (= F1).
 
-We follow Pradhan et al. (2014) in not accounting specially for discrepancy between the gold set of mentions and those predicted.
+`b_cubed` assesses the proportion of each mention's cluster that is shared between gold and predicted clusterings.
+
+`b_cubed_plus` is identical to `b_cubed`, but a correct KB identifier is required for a match in addition to a correct span.
+
+`muc` counts the number of edits required to translate the gold clustering into the prediction.
+
+`pairwise` measures the proportion of mention pairs occurring in the same cluster in both gold and predicted clusterings. It is similar to the Rand Index.
+
+Pradhan et al. (2014) give an excellent overview of clustering measures for coreference evaluation. We follow them in not accounting specially for discrepancy between the gold set of mentions and those predicted.
+
 
 # References
 
