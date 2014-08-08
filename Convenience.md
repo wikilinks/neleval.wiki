@@ -73,8 +73,34 @@ Usage for TAC13 output format:
 
 # Filtered evaluation
 
-[run_tac13_filtered.sh](../tree/master/scripts/run_tac13_filtered.sh)
-[run_tac14_filtered.sh](../tree/master/scripts/run_tac14_filtered.sh)
+The filtered evaluation scripts automate the following workflow:
+
+1. filter gold data to include a specific subset of instances
+2. filter each system run to include a specific subset of instances
+3. [run the basic evaluation over subset data](#basic-evaluation-and-reporting)
+
+The following are written to each subset output directory:
+
+* detailed evaluation report for each run (*.evaluation),
+* summary evaluation report for comparing runs (00report.tab).
+
+Usage for TAC14 output format:
+```bash
+./scripts/run_tac14_filtered.sh \
+    /path/to/gold.xml \              # TAC14 gold standard queries/mentions
+    /path/to/gold.tab \              # TAC14 gold standard link and nil annotations
+    /system/output/directory \       # directory containing (only) TAC14 system output files
+    /script/output/directory         # directory to which results are written
+```
+
+Usage for TAC13 output format:
+```bash
+./scripts/run_tac13_filtered.sh \
+    /path/to/gold.xml \              # TAC13 gold standard queries/mentions
+    /path/to/gold.tab \              # TAC13 gold standard link and nil annotations
+    /system/output/directory \       # directory containing (only) TAC13 system output files
+    /script/output/directory         # directory to which results are written
+```
 
 
 # Test evaluation on TAC 2013 data
