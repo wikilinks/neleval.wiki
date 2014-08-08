@@ -14,7 +14,7 @@ The basic evaluation scripts for [TAC13 data](../tree/master/scripts/run_tac13_e
 
 Usage:
 ```bash
-./scripts/run_tac13_evaluation.sh \
+[./scripts/run_tac13_evaluation.sh](../tree/master/scripts/run_tac13_evaluation.sh) \
     /path/to/gold.xml \              # gold standard queries/mentions
     /path/to/gold.tab \              # gold standard link and nil annotations
     /system/output/directory \       # directory containing (only) system output files
