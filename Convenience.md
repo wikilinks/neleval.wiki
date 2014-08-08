@@ -5,7 +5,7 @@ The repository includes [a number of convenience scripts](../tree/master/scripts
 
 # Basic evaluation and reporting
 
-The basic evaluation scripts:
+The basic evaluation scripts automate the following workflow:
 
 1. [convert the gold data to the evaluation tool format](Usage#convert-gold-standard-to-evaluation-format), 
 2. [convert each system run output to the evaluation tool format](Usage#convert-system-output-to-evaluation-format), 
