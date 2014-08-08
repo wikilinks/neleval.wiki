@@ -16,7 +16,7 @@ The following are written to the output directory:
 * detailed evaluation report for each run (*.evaluation),
 * summary evaluation report for comparing runs (00report.tab).
 
-[run_tac14_evaluation.sh](../tree/master/scripts/run_tac14_evaluation.sh) usage:
+Usage for TAC14 output format:
 ```bash
 ./scripts/run_tac14_evaluation.sh \
     /path/to/gold.xml \              # TAC14 gold standard queries/mentions
@@ -26,7 +26,7 @@ The following are written to the output directory:
     number_of_jobs                   # number of jobs for parallel mode
 ```
 
-[run_tac13_evaluation.sh](../tree/master/scripts/run_tac13_evaluation.sh) usage:
+Usage for TAC13 output format:
 ```bash
 ./scripts/run_tac13_evaluation.sh \
     /path/to/gold.xml \              # TAC13 gold standard queries/mentions
@@ -53,7 +53,7 @@ The following are written to the output directory:
 * summary confidence interval report for comparing runs (00report.*)
 * error type distribution for each run (*.analysis)
 
-[run_tac14_all.sh](../tree/master/scripts/run_tac14_all.sh) usage:
+Usage for TAC14 output format:
 ```bash
 ./scripts/run_tac14_all.sh \
     /path/to/gold.xml \              # TAC14 gold standard queries/mentions
@@ -62,7 +62,7 @@ The following are written to the output directory:
     /script/output/directory         # directory to which results are written
 ```
 
-[run_tac13_all.sh](../tree/master/scripts/run_tac13_all.sh) usage:
+Usage for TAC13 output format:
 ```bash
     /path/to/gold.xml \              # TAC13 gold standard queries/mentions
     /path/to/gold.tab \              # TAC13 gold standard link and nil annotations
