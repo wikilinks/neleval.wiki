@@ -8,10 +8,11 @@ The repository includes [a number of convenience scripts](../tree/master/scripts
 There are basic evaluation scripts for [TAC13 data](../tree/master/scripts/run_tac13_evaluation.sh) and [TAC14 data](../tree/master/scripts/run_tac14_evaluation.sh).
 
 These scripts:
-1 [convert gold data](Usage#convert-gold-standard-to-evaluation-format), 
-2 [convert system data](Usage#convert-system-output-to-evaluation-format), 
-3 [evaluate each system](Usage#evaluate-system-output), 
-4 and prepare a summary report for comparing systems.
+
+1. [convert gold data](Usage#convert-gold-standard-to-evaluation-format), 
+2. [convert system data](Usage#convert-system-output-to-evaluation-format), 
+3. [evaluate each system](Usage#evaluate-system-output), 
+4. and prepare a summary report for comparing systems.
 
 Usage:
 ```bash
