@@ -41,17 +41,17 @@ Usage for TAC13 output format:
 
 The analysis scripts automate the following workflow:
 
-1. [run the basic evaluation](#basic-evaluation-scripts)
-2. [calculate confidence intervals for each system run](Usage#calculate-confidence-intervals)
-3. [count errors for each system run (nil-as-link, link-as-nil, wrong-link counts)](Usage#analyze-error-types)
+1. [run the basic evaluation](#basic-evaluation-scripts),
+2. [calculate confidence intervals for each system run](Usage#calculate-confidence-intervals),
+3. [count errors for each system run (nil-as-link, link-as-nil, wrong-link counts)](Usage#analyze-error-types).
 
 The following are written to the output directory:
 
 * detailed evaluation report for each run (*.evaluation),
 * summary evaluation report for comparing runs (00report.tab),
 * detailed confidence interval report for each run (*.confidence),
-* summary confidence interval report for comparing runs (00report.*)
-* error type distribution for each run (*.analysis)
+* summary confidence interval report for comparing runs (00report.*),
+* error type distribution for each run (*.analysis).
 
 Usage for TAC14 output format:
 ```bash
@@ -75,9 +75,9 @@ Usage for TAC13 output format:
 
 The filtered evaluation scripts automate the following workflow:
 
-1. filter gold data to include a specific subset of instances
-2. filter each system run to include a specific subset of instances
-3. [run the basic evaluation over subset data](#basic-evaluation-and-reporting)
+1. filter gold data to include a specific subset of instances,
+2. filter each system run to include a specific subset of instances,
+3. [run the basic evaluation over subset data](#basic-evaluation-and-reporting).
 
 The following are written to each subset output directory:
 
@@ -86,13 +86,13 @@ The following are written to each subset output directory:
 
 The following subsets are defined:
 
-* PER - mentions with person entity type
-* ORG - mentions with organisation entity type
-* GPE - mentions with geo-political entity type
-* NW - mentions from newswire documents
-* WB - mentions from newsgroup and blog documents
-* DF - mentions from discussion forum documents
-* entity-document type combinations (PER_NW, PER_WB, PER_DF, ORG_NW, etc.)
+* PER - mentions with person entity type,
+* ORG - mentions with organisation entity type,
+* GPE - mentions with geo-political entity type,
+* NW - mentions from newswire documents,
+* WB - mentions from newsgroup and blog documents,
+* DF - mentions from discussion forum documents,
+* entity-document type combinations (PER_NW, PER_WB, PER_DF, ORG_NW, etc.).
 
 Usage for TAC14 output format:
 ```bash
@@ -114,3 +114,8 @@ Usage for TAC13 output format:
 
 
 # Test evaluation on TAC 2013 data
+
+The test evaluation script automates the following workflow:
+
+1. [run the basic evaluation](#basic-evaluation-scripts),
+2. compare evaluation output to officieal TAC13 results.
