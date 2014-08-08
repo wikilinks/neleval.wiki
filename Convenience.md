@@ -84,7 +84,7 @@ The following are written to each subset output directory:
 * detailed evaluation report for each run (*.evaluation),
 * summary evaluation report for comparing runs (00report.tab).
 
-The following subsets are currently are currently defined:
+The following subsets are defined:
 
 * PER - mentions with person entity type
 * ORG - mentions with organisation entity type
@@ -92,7 +92,7 @@ The following subsets are currently are currently defined:
 * NW - mentions from newswire documents
 * WB - mentions from newsgroup and blog documents
 * DF - mentions from discussion forum documents
-* each entity-document type combination (PER_NW, PER_WB, PER_DF, ORG_NW, etc.)
+* entity-document type combinations (PER_NW, PER_WB, PER_DF, ORG_NW, etc.)
 
 Usage for TAC14 output format:
 ```bash
