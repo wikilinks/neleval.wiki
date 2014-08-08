@@ -127,8 +127,6 @@ The following are written to the output directory:
 * copy of the official results sorted for comparison (00official.tab),
 * a diff report if the test fails (00diff.txt).
 
-The output should match and a PASS message should be printed to stdout.
-
 Usage for TAC13 official results:
 ```bash
 ./scripts/test_tac13_evaluation.sh \
