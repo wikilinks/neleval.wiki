@@ -15,7 +15,7 @@ To get help for a specific command:
 ./nel <command> -h
 ```
 
-The commands that are relevant to TAC evaluation and analysis are described below.
+The commands that are relevant to [TAC KBP entity linking](http://nlp.cs.rpi.edu/kbp/2014/) evaluation and analysis are described below.
 
 # Basic usage
 
