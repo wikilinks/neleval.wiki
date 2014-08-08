@@ -141,10 +141,10 @@ The following describes a workflow for evaluation over subsets of mentions. See 
 Prepared data is in a simple tab-separated format with one mention per line and six columns: `document_id`, `start_offset`, `end_offset`, `kb_or_nil_id`, `score`, `entity_type`. It is possible to use command line tools (e.g., `grep`, `awk`) to select mentions for evaluation, e.g.:
 ```bash
 cat gold.combined.tsv \       # prepared gold standard annotation
-    | egrep "^eng-(NG|WL)-" \ # select newsgroup and blog mentions
+    | egrep "^eng-(NG|WL)-" \ # select newsgroup and blog (WB) mentions
     > gold.WB.tsv             # filtered gold standard annotation
 cat system.combined.tsv \     # prepared system output
-    | egrep "^eng-(NG|WL)-" \ # select newsgroup and blog mentions
+    | egrep "^eng-(NG|WL)-" \ # select newsgroup and blog (WB) mentions
     > system.WB.tsv           # filtered system output
 ```
 
@@ -158,5 +158,5 @@ After filtering, evaluation is run as before:
     -f tab \                  # print results in tab-separated format
     -g gold.WB.tsv \          # filtered gold standard annotation
     system.WB.tsv \           # filtered system output
-    > system.PER.evaluation
+    > system.WB.evaluation
 ```
