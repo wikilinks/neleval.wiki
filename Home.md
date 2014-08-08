@@ -2,6 +2,7 @@ Reference implementation of evaluation measures for [TAC](http://www.nist.gov/ta
 
 ###Contents:
 * [Usage](Usage)
+* [Convenience](Convenience)
 * [Evaluation](Evaluation)
 * [Significance](Significance)
 * [Data](Data)
