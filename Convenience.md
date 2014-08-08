@@ -9,10 +9,10 @@ There are basic evaluation scripts for [TAC13 data](../tree/master/scripts/run_t
 
 These scripts:
 
-1. [convert gold data](Usage#convert-gold-standard-to-evaluation-format), 
-2. [convert system data](Usage#convert-system-output-to-evaluation-format), 
-3. [evaluate each system](Usage#evaluate-system-output), 
-4. and prepare a summary report for comparing systems.
+1. [convert the gold data to the evaluation tool format](Usage#convert-gold-standard-to-evaluation-format), 
+2. [convert each system run output to the evaluation tool format](Usage#convert-system-output-to-evaluation-format), 
+3. [evaluate each system run](Usage#evaluate-system-output), 
+4. and prepare a summary report for comparing runs.
 
 Usage:
 ```bash
