@@ -1,6 +1,6 @@
 # Overview
 
-The repository includes [a number of convenience scripts](../tree/master/scripts/) to illustrate and automate [common usage](Usage).
+The repository includes [a number of convenience scripts](../tree/master/scripts/) to illustrate and automate common usage.
 
 
 # Basic evaluation and reporting
