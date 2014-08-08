@@ -118,7 +118,7 @@ Usage for TAC13 output format:
 The test evaluation script automates the following workflow:
 
 1. [run the basic evaluation](#basic-evaluation-scripts),
-2. compare evaluation output to officieal TAC13 results.
+2. compare evaluation output to official TAC13 results.
 
 The following are written to the output directory:
 
@@ -127,3 +127,15 @@ The following are written to the output directory:
 * copy of the official results sorted for comparison (00official.tab).
 
 The output should match and a PASS message should be printed to stdout. If the output doesn't match, a FAIL message is printed and a diff is written to the output directory (00diff.txt).
+
+Usage for TAC13 official results:
+```bash
+./scripts/test_tac13_evaluation.sh \
+    /path/to/gold.xml \              # TAC13 gold standard queries/mentions
+    /path/to/gold.tab \              # TAC13 gold standard link and nil annotations
+    /system/output/directory \       # directory containing (only) TAC13 system output files
+    /system/scores/directory \       # directory containing official score summary reports
+    /script/output/directory         # directory to which results are written
+```
+
+The system data from TAC13 is distributed in the `KBP2013_English_Entity_Linking_Evaluation_Results` download from NIST. When running `test_tac13_evaluation.sh`, provide the `KBP2013_english_entity-linking_runs` and the `KBP2013_english_entity-linking_scores` subdirectories.
