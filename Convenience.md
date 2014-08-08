@@ -1,12 +1,27 @@
 # Overview
 
-The repository includes [a number of bash scripts](../tree/master/scripts/) to illustrate and automate [common usage](Usage).
+The repository includes [a number of convenience scripts](../tree/master/scripts/) to illustrate and automate [common usage](Usage).
 
 
 ## Basic evaluation and reporting
 
-[run_tac13_evaluation.sh](../tree/master/scripts/run_tac13_evaluation.sh)
-[run_tac14_evaluation.sh](../tree/master/scripts/run_tac14_evaluation.sh)
+There are basic evaluation scripts for [TAC13 data](../tree/master/scripts/run_tac13_evaluation.sh) and [TAC14 data](../tree/master/scripts/run_tac14_evaluation.sh).
+
+These scripts:
+1 [convert gold data](Usage#convert-gold-standard-to-evaluation-format), 
+2 [convert system data](Usage#convert-system-output-to-evaluation-format), 
+3 [evaluate each system](Usage#evaluate-system-output), 
+4 and prepare a summary report for comparing systems.
+
+Usage:
+```bash
+./scripts/run_tac13_evaluation.sh \
+    /path/to/gold.xml \              # gold standard queries/mentions
+    /path/to/gold.tab \              # gold standard link and nil annotations
+    /system/output/directory \       # directory containing (only) system output files
+    /script/output/directory \       # directory to which results are written
+    number_of_jobs                   # number of jobs for parallel mode 
+```
 
 
 ## Analysis and confidence reporting
