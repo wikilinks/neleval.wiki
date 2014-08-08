@@ -5,9 +5,7 @@ The repository includes [a number of convenience scripts](../tree/master/scripts
 
 ## Basic evaluation and reporting
 
-There are basic evaluation scripts for [TAC13 data](../tree/master/scripts/run_tac13_evaluation.sh) and [TAC14 data](../tree/master/scripts/run_tac14_evaluation.sh).
-
-These scripts:
+The basic evaluation scripts for [TAC13 data](../tree/master/scripts/run_tac13_evaluation.sh) and [TAC14 data](../tree/master/scripts/run_tac14_evaluation.sh):
 
 1. [convert the gold data to the evaluation tool format](Usage#convert-gold-standard-to-evaluation-format), 
 2. [convert each system run output to the evaluation tool format](Usage#convert-system-output-to-evaluation-format), 
