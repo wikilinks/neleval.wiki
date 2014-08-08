@@ -13,8 +13,8 @@ The basic evaluation scripts automate the following workflow:
 
 The following are written to the output directory:
 
-* detailed evaluation report for each system (*.evaluation),
-* summary report for comparing runs (00report.tab).
+* detailed evaluation report for each run (*.evaluation),
+* summary evaluation report for comparing runs (00report.tab).
 
 [run_tac14_evaluation.sh](../tree/master/scripts/run_tac14_evaluation.sh) usage:
 ```bash
@@ -39,15 +39,36 @@ The following are written to the output directory:
 
 # Analysis and confidence reporting
 
-The analysis scripts:
+The analysis scripts automate the following workflow:
 
 1. [run the basic evaluation](#basic-evaluation-scripts)
-2. 
+2. [calculate confidence intervals for each system run](Usage#calculate-confidence-intervals)
+3. [count errors for each system run (nil-as-link, link-as-nil, wrong-link counts)](Usage#analyze-error-types)
 
-[run_tac13_all.sh](../tree/master/scripts/run_tac13_all.sh)
-[run_tac14_all.sh](../tree/master/scripts/run_tac14_all.sh)
+The following are written to the output directory:
 
-TODO add run_confidence_report call to these scripts.
+* detailed evaluation report for each run (*.evaluation),
+* summary evaluation report for comparing runs (00report.tab),
+* detailed confidence interval report for each run (*.confidence),
+* summary confidence interval report for comparing runs (00report.*)
+* error type distribution for each run (*.analysis)
+
+[run_tac14_all.sh](../tree/master/scripts/run_tac14_all.sh) usage:
+```bash
+./scripts/run_tac14_all.sh \
+    /path/to/gold.xml \              # TAC14 gold standard queries/mentions
+    /path/to/gold.tab \              # TAC14 gold standard link and nil annotations
+    /system/output/directory \       # directory containing (only) TAC14 system output files
+    /script/output/directory         # directory to which results are written
+```
+
+[run_tac13_all.sh](../tree/master/scripts/run_tac13_all.sh) usage:
+```bash
+    /path/to/gold.xml \              # TAC13 gold standard queries/mentions
+    /path/to/gold.tab \              # TAC13 gold standard link and nil annotations
+    /system/output/directory \       # directory containing (only) TAC13 system output files
+    /script/output/directory         # directory to which results are written
+```
 
 
 # Filtered evaluation
