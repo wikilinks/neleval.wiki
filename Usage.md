@@ -69,12 +69,16 @@ cat /path/to/system.tab \
 To calculate micro-averaged scores for all evaluation measures:
 ```bash
 ./nel evaluate \
-    -l all \                  # report all linking evaluation measures
-    -c all \                  # report all clustering evaluation measures
+    -m all \                  # report all evaluation measures
     -f tab \                  # print results in tab-separated format
     -g gold.combined.tsv \    # prepared gold standard annotation
     system.combined.tsv \     # prepared system output
     > system.evaluation
+```
+
+To list available evaluation measures:
+```bash
+./nel list-metrics
 ```
 
 
@@ -88,14 +92,14 @@ The following describes additional commands for analysis. See also [run_tac14_al
 To calculate confidence intervals using bootstrap resampling:
 ```bash
 ./cne confidence \
-    -l tac14 \                # report CI for TAC14 wikification measure
+    -m strong_typed_link_match \ # report CI for TAC14 wikification measure
     -f tab \                  # print results in tab-separated format
     -g gold.combined.tsv \    # prepared gold standard annotation
     system.combined.tsv \     # prepared system output
     > system.confidence
 ```
 
-We recommend that you `pip install joblib` and use `-j NUM_JOBS` to run this in parallel.
+We recommend that you `pip install joblib` and use `-j NUM_JOBS` to run this in parallel. This is also faster if an individual evaluation measure is specified (e.g., strong_typed_link_match) rather than groups of measures (e.g., tac).
 
 The [run_report_confidence.sh](../tree/master/scripts/run_report_confidence.sh) script is available to create reports comparing multiple systems.
 
@@ -153,8 +157,7 @@ cat system.combined.tsv \     # prepared system output
 After filtering, evaluation is run as before:
 ```bash
 ./nel evaluate \
-    -l all \                  # report all linking evaluation measures
-    -c all \                  # report all clustering evaluation measures
+    -m all \                  # report all evaluation measures
     -f tab \                  # print results in tab-separated format
     -g gold.WB.tsv \          # filtered gold standard annotation
     system.WB.tsv \           # filtered system output
