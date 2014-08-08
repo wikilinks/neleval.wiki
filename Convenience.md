@@ -138,7 +138,7 @@ Usage for TAC13 official results:
     /script/output/directory         # directory to which results are written
 ```
 
-The system data from TAC13 is distributed by NIST. When running `test_tac13_evaluation.sh`, provide:
+The system data from TAC13 is distributed by NIST. When running the test evaluation script, provide:
 * `KBP2013_English_Entity_Linking_Evaluation_Results/KBP2013_english_entity-linking_runs`,
 * `KBP2013_English_Entity_Linking_Evaluation_Results/KBP2013_english_entity-linking_scores`.
 
