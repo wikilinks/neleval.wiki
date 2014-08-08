@@ -79,12 +79,12 @@ The filtered evaluation scripts automate the following workflow:
 2. filter each system run to include a specific subset of instances,
 3. [run the basic evaluation over subset data](#basic-evaluation-and-reporting).
 
-The following are written to each subset output directory:
+The following are written to an output directory for each subset:
 
 * detailed evaluation report for each run (*.evaluation),
 * summary evaluation report for comparing runs (00report.tab).
 
-The following subsets are defined:
+The following subsets/directorys are defined:
 
 * PER - mentions with person entity type,
 * ORG - mentions with organisation entity type,
@@ -119,3 +119,11 @@ The test evaluation script automates the following workflow:
 
 1. [run the basic evaluation](#basic-evaluation-scripts),
 2. compare evaluation output to officieal TAC13 results.
+
+The following are written to the output directory:
+
+* detailed evaluation report for each run (*.evaluation),
+* summary evaluation report for comparing runs (00report.tab),
+* copy of the official results sorted for comparison (00official.tab).
+
+The output should match and a PASS message should be printed to stdout. If the output doesn't match, a FAIL message is printed and a diff is written to the output directory (00diff.txt).
