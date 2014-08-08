@@ -9,8 +9,12 @@ The basic evaluation scripts:
 
 1. [convert the gold data to the evaluation tool format](Usage#convert-gold-standard-to-evaluation-format), 
 2. [convert each system run output to the evaluation tool format](Usage#convert-system-output-to-evaluation-format), 
-3. [evaluate each system run](Usage#evaluate-system-output), 
-4. prepare a summary report for comparing runs.
+3. [evaluate each system run](Usage#evaluate-system-output).
+
+The following are written to the output directory:
+
+* detailed evaluation report for each system (*.evaluation),
+* summary report for comparing runs (00report.tab).
 
 [run_tac14_evaluation.sh](../tree/master/scripts/run_tac14_evaluation.sh) usage:
 ```bash
@@ -34,6 +38,11 @@ The basic evaluation scripts:
 
 
 # Analysis and confidence reporting
+
+The analysis scripts:
+
+1. [run the basic evaluation](#basic-evaluation-scripts)
+2. 
 
 [run_tac13_all.sh](../tree/master/scripts/run_tac13_all.sh)
 [run_tac14_all.sh](../tree/master/scripts/run_tac14_all.sh)
