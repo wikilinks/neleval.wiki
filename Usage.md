@@ -99,7 +99,7 @@ We recommend that you `pip install joblib` and use `-j NUM_JOBS` to run this in 
 
 The [run_report_confidence.sh](../tree/master/scripts/run_report_confidence.sh) script is available to create reports comparing multiple systems.
 
-Note that bootstrap resampling is not appropriate for nil clustering measures. For more detail, see [significance wiki page](Significance).
+Note that bootstrap resampling is not appropriate for nil clustering measures. For more detail, see [the Significance wiki page](Significance).
 
 
 ## Calculate significant differences
@@ -117,7 +117,7 @@ It is also possible to calculate pairwise differences:
 
 We recommend calculating significance for selected system pairs as it can take a while over all N choose 2 combinations of systems.  You can also use `-j NUM_JOBS` to run this in parallel.
 
-Note that bootstrap resampling is not appropriate for nil clustering measures. For more detail, see [significance wiki page](Significance).
+Note that bootstrap resampling is not appropriate for nil clustering measures. For more detail, see [the Significance wiki page](Significance).
 
 
 ## Analyze error types
