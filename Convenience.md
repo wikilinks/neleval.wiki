@@ -138,6 +138,10 @@ Usage for TAC13 official results:
     /script/output/directory         # directory to which results are written
 ```
 
+The gold data from TAC13 is distributed by LDC. When running the test evaluation script, provide:
+* `LDC2013E90_TAC_2013_KBP_English_Entity_Linking_Evaluation_Queries_and_Knowledge_Base_Links_V1.1/data/tac_2013_kbp_english_entity_linking_evaluation_queries.xml`,
+* `LDC2013E90_TAC_2013_KBP_English_Entity_Linking_Evaluation_Queries_and_Knowledge_Base_Links_V1.1/data/tac_2013_kbp_english_entity_linking_evaluation_KB_links.tab`.
+
 The system data from TAC13 is distributed by NIST. When running the test evaluation script, provide:
 * `KBP2013_English_Entity_Linking_Evaluation_Results/KBP2013_english_entity-linking_runs`,
 * `KBP2013_English_Entity_Linking_Evaluation_Results/KBP2013_english_entity-linking_scores`.
