@@ -6,7 +6,7 @@ Reference implementation of evaluation measures for [TAC](http://www.nist.gov/ta
   <dd>Documentation of commands and workflows.</dd>
 
   <dt><a href="Convenience">Convenience</a></dt>
-  <dd>Scripts automating common workflows.</dd>
+  <dd>Scripts illustrating common workflows.</dd>
 
   <dt><a href="Evaluation">Evaluation</a></dt>
   <dd>Description of evaluation measures.</dd>
