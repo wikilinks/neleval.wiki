@@ -2,7 +2,7 @@ Reference implementation of evaluation measures for [TAC](http://www.nist.gov/ta
 
 ###Contents:
 <dl>
-  <dt><a href="../Usage">Usage</a></dt>
+  <dt><a href="Usage">Usage</a></dt>
   <dd>Documentation of commands and workflows.</dd>
 
   <dt><a href="Convenience">Convenience</a></dt>
