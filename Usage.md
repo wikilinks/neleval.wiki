@@ -91,7 +91,7 @@ The following describes additional commands for analysis. See also [run_tac14_al
 
 To calculate confidence intervals using bootstrap resampling:
 ```bash
-./cne confidence \
+./nel confidence \
     -m strong_typed_link_match \ # report CI for TAC14 wikification measure
     -f tab \                  # print results in tab-separated format
     -g gold.combined.tsv \    # prepared gold standard annotation
@@ -110,7 +110,7 @@ Note that bootstrap resampling is not appropriate for nil clustering measures. F
 
 It is also possible to calculate pairwise differences:
 ```bash
-./cne significance \
+./nel significance \
     --permute \               # use permutation method
     -f tab \                  # print results in tab-separated format
     -g gold.combined.tsv \    # prepared gold standard annotation
