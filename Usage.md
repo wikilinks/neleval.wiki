@@ -78,7 +78,7 @@ To calculate micro-averaged scores for all evaluation measures:
 
 To list available evaluation measures:
 ```bash
-./nel list-metrics
+./nel list-measures
 ```
 
 
