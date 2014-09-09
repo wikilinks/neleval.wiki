@@ -39,7 +39,7 @@ The evaluation tool also provides a number of diagnostic measures available to i
 
 ## Document-level tagging evaluation
 
-`link_entity_match` is a micro-averaged document-level set-of-titles measure. It is the same as entity match reported by Cornolti et al.
+`entity_match` is a micro-averaged document-level set-of-titles measure. It is the same as entity match reported by Cornolti et al.
 
 
 ## Clustering evaluation
