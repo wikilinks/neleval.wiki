@@ -135,6 +135,7 @@ To create a table of classification errors:
     > system.analysis
 ```
 
+Without the `-s` flag, the `analyze` command will list and categorize differences between the gold standard and system output.
 
 # Filter data for evaluation on subsets
 
