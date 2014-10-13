@@ -25,14 +25,14 @@ The evaluation tool also provides a number of diagnostic measures available to i
 
 `strong_mention_match` is a micro-averaged evaluation of entity mentions. A system span must match a gold span exactly to be counted as correct.
 
-`strong_typed_mention_match` additionally requires the correct entity type. This is equivalent to the CoNLL NER evaluation (Tjong Kim Sang & De Meulder, 2003).
+`strong_typed_mention_match` additionally requires the correct entity type. This is equivalent to the CoNLL NER evaluation ([Tjong Kim Sang & De Meulder, 2003](http://www.cnts.ua.ac.be/conll2003/pdf/14247tjo.pdf)).
 
 `strong_linked_mention_match` is the same as `strong_mention_match` but only considers non-nil mentions that are linked to KB identifier.
 
 
 ## Linking evaluation
 
-`strong_link_match` is a micro-averaged evaluation of links. A system link must have the same span and KB identifier as a gold link to be counted as correct. This is equivalent to Cornolti et al.'s (2013) strong annotation match. Recall here is equivalent to KB accuracy from TAC tasks before 2014.
+`strong_link_match` is a micro-averaged evaluation of links. A system link must have the same span and KB identifier as a gold link to be counted as correct. This is equivalent to [Cornolti et al.'s (2013)](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/40749.pdf) strong annotation match. Recall here is equivalent to KB accuracy from TAC tasks before 2014.
 
 `strong_nil_match` is a micro-averaged evaluation of nil mentions. A system nil must have the same span as a gold nil to be counted as correct. Recall here is equivalent to nil accuracy from TAC tasks before 2014.
 
@@ -41,7 +41,7 @@ The evaluation tool also provides a number of diagnostic measures available to i
 
 ## Document-level tagging evaluation
 
-`entity_match` is a micro-averaged document-level set-of-titles measure. It is the same as entity match reported by Cornolti et al.
+`entity_match` is a micro-averaged document-level set-of-titles measure. It is the same as entity match reported by [Cornolti et al. (2013)](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/40749.pdf).
 
 
 ## Clustering evaluation
@@ -56,7 +56,7 @@ The evaluation tool also provides a number of diagnostic measures available to i
 
 `pairwise` measures the proportion of mention pairs occurring in the same cluster in both gold and predicted clusterings. It is similar to the Rand Index.
 
-For more detail, see Pradhan et al.'s (2014) excellent overview of clustering measures for coreference evaluation.
+For more detail, see [Pradhan et al.'s (2014)](http://www.aclweb.org/anthology/P14-2006.pdf) excellent overview of clustering measures for coreference evaluation.
 
 
 # References
