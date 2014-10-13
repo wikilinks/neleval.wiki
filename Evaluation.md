@@ -13,7 +13,7 @@ TAC 2014 will report two official measures, one for linking/wikification and one
 
 ## Clustering evaluation
 
-`mention_ceaf` is based on a one-to-one alignment between system and gold clusters — both KB and nil. It computes an optimal mapping based on overlap between system-gold cluster pairs. System and gold mentions must have the same span to affect the alignment. However, unmatched mentions do affect precision and recall.
+`mention_ceaf` is based on a one-to-one alignment between system and gold clusters — both KB and nil. It computes an optimal mapping based on overlap between system-gold cluster pairs. System and gold mentions must have the same span to affect the alignment. Unmatched mentions also affect precision and recall.
 
 
 # Additional diagnostic measures
