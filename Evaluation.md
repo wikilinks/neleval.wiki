@@ -23,7 +23,9 @@ The evaluation tool also provides a number of diagnostic measures available to i
 
 ## Mention detection evaluation
 
-`strong_mention_match` is a micro-averaged evaluation of entity mentions. A system span must match a gold span exactly to be counted as correct. This is equivalent to the CoNLL NER evaluation (Tjong Kim Sang & De Meulder, 2003) without entity types.
+`strong_mention_match` is a micro-averaged evaluation of entity mentions. A system span must match a gold span exactly to be counted as correct.
+
+`strong_typed_mention_match` additionally requires the correct entity type. This is equivalent to the CoNLL NER evaluation (Tjong Kim Sang & De Meulder, 2003).
 
 `strong_linked_mention_match` is the same as `strong_mention_match` but only considers non-nil mentions that are linked to KB identifier.
 
