@@ -61,4 +61,5 @@ The aggregator defines how corpus-level scores are computed from individual inst
 | *b_cubed* | Assess the proportion of each mention's cluster that is shared between gold and system clusterings |
 | *entity_ceaf* | Calculate optimal one-to-one alignment between system and gold clusters based on Dice coefficient, and get the total aligned score relative to aligning each cluster with itself |
 | *mention_ceaf* | Calculate optimal one-to-one alignment between system and gold clusters based on number of overlapping mentions, and get the total aligned score relative to aligning each cluster with itself |
-| *pairwise* | TODO |
+| *pairwise* | The proportion of true co-clustered mention pairs that are predicted, etc., as used in computing BLANC |
+| *pairwise_negative* | The proportion of true *not* co-clustered mention pairs that are predicted, etc., as used in computing BLANC |
