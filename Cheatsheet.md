@@ -55,11 +55,10 @@ The aggregator defines how corpus-level scores are computed from individual inst
 | Aggregator | Description |
 | ---------- | ----------- |
 | **Mention, linking, tagging evaluations** | |
-| *sets-micro* | Take the unique set of tuples per document as defined **key**, then micro-average document-level tp, fp and fn counts |
+| *sets-micro* | Take the unique set of tuples as defined by **key** across the gold and system data, then micro-average document-level tp, fp and fn counts |
 | **Clustering evaluation** | |
 | *muc* | Count the total number of edits required to translate from the gold to the system clustering |
 | *b_cubed* | Assess the proportion of each mention's cluster that is shared between gold and system clusterings |
-| *b_cubed_plus* | Identical to *b_cubed_plus*, but also require the correct KB identifier for linked mentions |
-| *entity_ceaf* | Calculate optimal one-to-one alignment between system and gold clusters based on Dice coefficient, assign unaligned mentions to singleton clusters, then micro-average cluster-level tp, fp and fn counts |
-| *mention_ceaf* | Calculate optimal one-to-one alignment between system and gold clusters based on overlap, assign unaligned mentions to singleton clusters, then micro-average cluster-level tp, fp and fn counts |
+| *entity_ceaf* | Calculate optimal one-to-one alignment between system and gold clusters based on Dice coefficient, and get the total aligned score relative to aligning each cluster with itself |
+| *mention_ceaf* | Calculate optimal one-to-one alignment between system and gold clusters based on number of overlapping mentions, and get the total aligned score relative to aligning each cluster with itself |
 | *pairwise* | TODO |
