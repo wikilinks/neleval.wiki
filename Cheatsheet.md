@@ -15,7 +15,7 @@
 | *entity_match* | docid,kbid | is_linked | sets-micro |
 | **Clustering evaluation measures** | | | |
 | *muc* | span | NA | muc |
-| *b_cubed | span | NA | b_cubed |
+| *b_cubed* | span | NA | b_cubed |
 | *b_cubed_plus* | span,kbid | NA | b_cubed |
 | *entity_ceaf* | span | NA | entity_ceaf |
 | *mention_ceaf* | span | NA | mention_ceaf |
