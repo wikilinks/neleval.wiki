@@ -31,7 +31,7 @@ The key defines how system output is matched against the gold standard.
 | --- | ----------- |
 | *span* | Begin and end offsets must be the same |
 | *type* | Entity type must be the same |
-| *kbid* | KB identifier must be the same |
+| *kbid* | KB identifier must be the same, or must both be NIL |
 | *docid* | Document identifier must be the same |
 
 Note that evaluation is per-document so docid in the entity_match definition is technically redundant.
@@ -46,8 +46,20 @@ The filter defines what mentions are removed before precision, recall and f-scor
 | *is_nil* | Only keep mentions that are not resolved to known KB identifiers |
 | *is_first* | Only keep the first mention in a document of a given KB/NIL identifier |
 
-Note that the *is_first* filter is intended to provide clustering evaluation similar to the entity_match evaluation of linking performance.
+Note that the *is_first* filter is intended to provide clustering evaluation similar to the *entity_match* evaluation of linking performance.
 
 # Aggregator
 
-**TODO**
+The aggregator defines how corpus-level scores are computed from individual instances.
+
+| Aggregator | Description |
+| ---------- | ----------- |
+| **Mention, linking, tagging evaluations** | |
+| *sets-micro* | Take the unique set of tuples per document as defined **key**, then micro-average document-level tp, fp and fn counts |
+| **Clustering evaluation** | |
+| *muc* | Count the total number of edits required to translate from the gold to the system clustering |
+| *b_cubed* | Assess the proportion of each mention's cluster that is shared between gold and system clusterings |
+| *b_cubed_plus* | Identical to *b_cubed_plus*, but also require the correct KB identifier for linked mentions |
+| *entity_ceaf* | Calculate optimal one-to-one alignment between system and gold clusters based on Dice coefficient, assign unaligned mentions to singleton clusters, then micro-average cluster-level tp, fp and fn counts |
+| *mention_ceaf* | Calculate optimal one-to-one alignment between system and gold clusters based on overlap, assign unaligned mentions to singleton clusters, then micro-average cluster-level tp, fp and fn counts |
+| *pairwise* | TODO |
