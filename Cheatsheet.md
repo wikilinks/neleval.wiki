@@ -1,3 +1,5 @@
+This describes measures as listed by `nel list-measures`.
+
 | Measure | Key | Filter | Aggregator |
 | ------- | --- | ------ | ---------- |
 | **Mention evaluation measures** | | | |
