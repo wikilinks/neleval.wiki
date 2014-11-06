@@ -1,6 +1,6 @@
 # Overview
 
-The evaluation tool provides a range of linking and clustering evaluation measures. These are described briefly below and listed by the `nel list-measures` command. For more details of correspondences between linking measures here and in the literature, see [Hachey et al. (2014)](http://www.aclweb.org/anthology/P14-2076.pdf). For clustering, see [Pradhan et al. (2014)](http://www.aclweb.org/anthology/P14-2006.pdf). For a quick reference, see our [cheatsheet|Cheatsheet].
+The evaluation tool provides a range of linking and clustering evaluation measures. These are described briefly below and listed by the `nel list-measures` command. For more details of correspondences between linking measures here and in the literature, see [Hachey et al. (2014)](http://www.aclweb.org/anthology/P14-2076.pdf). For clustering, see [Pradhan et al. (2014)](http://www.aclweb.org/anthology/P14-2006.pdf). For a quick reference, see our [cheatsheet](Cheatsheet).
 
 
 # Official TAC 2014 measures
