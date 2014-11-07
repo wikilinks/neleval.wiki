@@ -29,12 +29,10 @@ The key defines how system output is matched against the gold standard.
 
 | Key | Description |
 | --- | ----------- |
-| *span* | Begin and end offsets must be the same |
+| *span* | Document identifier, begin offset and end offset must be the same |
 | *type* | Entity type must be the same |
 | *kbid* | KB identifier must be the same, or must both be NIL |
 | *docid* | Document identifier must be the same |
-
-Note that evaluation is per-document so docid in the entity_match definition is technically redundant.
 
 # Filter
 
