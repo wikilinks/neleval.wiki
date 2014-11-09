@@ -23,16 +23,19 @@ This describes measures as listed by `nel list-measures`.
 | *mention_ceaf* | span | NA | mention_ceaf |
 | *pairwise* | span | NA | pairwise |
 
+
 # Key
 
 The key defines how system output is matched against the gold standard.
 
 | Key | Description |
 | --- | ----------- |
-| *span* | Document identifier, begin offset and end offset must be the same |
+| *docid* | Document identifier must be the same |
+| *start* | Start offset must be the same |
+| *end* | End offset must be the same |
+| *span* | *docid*, *start* and *end* must be the same |
 | *type* | Entity type must be the same |
 | *kbid* | KB identifier must be the same, or must both be NIL |
-| *docid* | Document identifier must be the same |
 
 # Filter
 
