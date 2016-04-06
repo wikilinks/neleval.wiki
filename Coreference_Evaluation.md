@@ -15,7 +15,7 @@ Note that we do not directly report BLANC, although we facilitate calculation of
 
 ## Validation of equivalence to reference implementation
 
-We have empirically verified the equivalence of metric implementation between our system and `scorer.pl`. By pointing the `COREFSCORER` environment variable to a local copy of `scorer.pl`, our system will cross-check the results automatically. (This will, however, be extremely slow for complicated CEAF calculations.)
+We have empirically verified the equivalence of metric implementation between our system and `scorer.pl`. By pointing the `COREFSCORER` environment variable to a local copy of `scorer.pl`, our system will [cross-check the results automatically](https://github.com/wikilinks/neleval/blob/v3.0.0/neleval/coref_metrics.py#L139). (This will, however, be extremely slow for complicated CEAF calculations.)
 
 ## Importing CoNLL 2011-2012 shared task formatted data
 
