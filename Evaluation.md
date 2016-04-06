@@ -56,7 +56,7 @@ The evaluation tool also provides a number of diagnostic measures available to i
 
 `pairwise` measures the proportion of mention pairs occurring in the same cluster in both gold and predicted clusterings. It is similar to the Rand Index.
 
-For more detail, see [Pradhan et al.'s (2014)](http://www.aclweb.org/anthology/P14-2006.pdf) excellent overview of clustering measures for coreference evaluation.
+For more detail, see [Pradhan et al.'s (2014)](http://www.aclweb.org/anthology/P14-2006.pdf) excellent overview of clustering measures for coreference evaluation, and our [Coreference_Evaluation](implementation notes).
 
 ## Custom measures
 
