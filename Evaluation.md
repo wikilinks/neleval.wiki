@@ -58,6 +58,9 @@ The evaluation tool also provides a number of diagnostic measures available to i
 
 For more detail, see [Pradhan et al.'s (2014)](http://www.aclweb.org/anthology/P14-2006.pdf) excellent overview of clustering measures for coreference evaluation.
 
+## Custom measures
+
+Our scorer supports specification of some custom evaluation measures. See `./nel list-measures`.
 
 # References
 
