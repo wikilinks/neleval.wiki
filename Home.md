@@ -11,6 +11,9 @@ Reference implementation of evaluation measures for [TAC](http://www.nist.gov/ta
   <dt><a href="Evaluation">Evaluation</a></dt>
   <dd>Description of evaluation measures.</dd>
 
+  <dt><a href="Coreference_Evaluation">Coreference Evaluation</a></dt>
+  <dd>Notes on coreference evaluation.</dd>
+
   <dt><a href="Significance">Significance</a></dt>
   <dd>Confidence intervals and pairwise significance</dd>
 
