@@ -1,4 +1,4 @@
-Pradhan et al. have published "Scoring Coreference Partitions of Predicted Mentions: A Reference Implementation" (ACL 2014) describing their Perl-based [scoring tool](https://github.com/conll/reference-coreference-scorers) AKA `scorer.pl`. The neleval package reimplements these measures with a number of efficiency improvements, particularly to CEAF, and especially valuable in the cross-document coreference evaluation setting.
+Pradhan et al. have published "Scoring Coreference Partitions of Predicted Mentions: A Reference Implementation" (ACL 2014) describing their Perl-based [scoring tool](https://github.com/conll/reference-coreference-scorers) AKA `scorer.pl`. The neleval package reimplements these measures (MUC, B-cubed, Entity CEAF, Mention CEAF, and the pairwise coreference and non-coreference measures that constitute BLANC) with a number of efficiency improvements, particularly to CEAF, and especially valuable in the cross-document coreference evaluation setting.
 
 ## CEAF calculation efficiency
 
