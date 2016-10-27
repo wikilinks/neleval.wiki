@@ -23,6 +23,9 @@ This describes measures as listed by `nel list-measures`.
 | *mention_ceaf* | span | NA | mention_ceaf |
 | *pairwise* | span | NA | pairwise |
 
+# Grouped measures
+
+By default measures are aggregated over the corpus as a whole. Using the `--by-doc` and/or `--by-type` flags to `nel evaluate` will instead aggregate measures per document or entity type, and then report per-doc/type and overall (micro- and macro-averaged) performance. *Note that micro-average does not equate to whole-corpus aggregation for coreference aggregates, but represents clustering performance disregarding cross-document coreference.*
 
 # Key
 
