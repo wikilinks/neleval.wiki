@@ -29,6 +29,8 @@ The evaluation tool also provides a number of diagnostic measures available to i
 
 `strong_linked_mention_match` is the same as `strong_mention_match` but only considers non-nil mentions that are linked to KB identifier.
 
+Measures sensitive to partial overlap between the system and gold mentions, using the [LoReHLT metric](https://www.nist.gov/sites/default/files/documents/itl/iad/mig/LoReHLT16EvalPlan_v1-01.pdf) can be constructed with aggregates such as `overlap-sumsum`. See the [Cheatsheet](Cheatsheet).
+
 
 ## Linking evaluation
 
