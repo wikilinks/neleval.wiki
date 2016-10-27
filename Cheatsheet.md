@@ -3,18 +3,18 @@ This describes measures as listed by `nel list-measures`.
 | Measure | Key | Filter | Aggregator |
 | ------- | --- | ------ | ---------- |
 | **Mention evaluation measures** | | | |
-| *strong_mention_match* | span | NA | sets-micro |
-| *strong_typed_mention_match* | span,type | NA | sets-micro |
-| *strong_linked_mention_match* | span | is_linked | sets-micro |
+| *strong_mention_match* | span | NA | sets |
+| *strong_typed_mention_match* | span,type | NA | sets |
+| *strong_linked_mention_match* | span | is_linked | sets |
 | **Linking evaluation measures** | | | |
-| *strong_link_match* | span,kbid | is_linked | sets-micro |
-| *strong_nil_match* | span | is_nil | sets-micro |
-| *strong_all_match* | span,kbid | NA | sets-micro |
-| *strong_typed_link_match* | span,type,kbid | is_linked | sets-micro |
-| *strong_typed_nil_match* | span,type| is_nil | sets-micro |
-| *strong_typed_all_match* | span,type,kbid | NA | sets-micro |
+| *strong_link_match* | span,kbid | is_linked | sets |
+| *strong_nil_match* | span | is_nil | sets |
+| *strong_all_match* | span,kbid | NA | sets |
+| *strong_typed_link_match* | span,type,kbid | is_linked | sets |
+| *strong_typed_nil_match* | span,type| is_nil | sets |
+| *strong_typed_all_match* | span,type,kbid | NA | sets |
 | **Document-level tagging evaluation** | | | |
-| *entity_match* | docid,kbid | is_linked | sets-micro |
+| *entity_match* | docid,kbid | is_linked | sets |
 | **Clustering evaluation measures** | | | |
 | *muc* | span | NA | muc |
 | *b_cubed* | span | NA | b_cubed |
