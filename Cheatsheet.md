@@ -56,7 +56,8 @@ The aggregator defines how corpus-level scores are computed from individual inst
 | Aggregator | Description |
 | ---------- | ----------- |
 | **Mention, linking, tagging evaluations** | |
-| *sets-micro* | Take the unique set of tuples as defined by **key** across the gold and system data, then micro-average document-level tp, fp and fn counts |
+| *sets* | Take the unique set of tuples as defined by **key** across the gold and system data, then micro-average document-level tp, fp and fn counts. |
+| *overlap-{max,sum}{max,sum}* | For tasks in which the gold and system must produce non-overlapping annotations, these scores account for partial overlap between gold and system mentions, as defined for the [LoReHLT evaluation](https://www.nist.gov/sites/default/files/documents/itl/iad/mig/LoReHLT16EvalPlan_v1-01.pdf). |
 | **Clustering evaluation** | |
 | *muc* | Count the total number of edits required to translate from the gold to the system clustering |
 | *b_cubed* | Assess the proportion of each mention's cluster that is shared between gold and system clusterings |
