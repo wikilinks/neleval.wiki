@@ -1,6 +1,6 @@
 Reference implementation of evaluation measures for [TAC](http://www.nist.gov/tac) named entity linking (NEL) evaluation.
 
-###Contents:
+### Contents:
 <dl>
   <dt><a href="Usage">Usage</a></dt>
   <dd>Documentation of commands and workflows.</dd>
